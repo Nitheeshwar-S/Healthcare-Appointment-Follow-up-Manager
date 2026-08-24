@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.gradient-brand {
+  background: linear-gradient(135deg, #0f766e 0%, #0d9488 50%, #2563eb 100%);
+}
+
+.badge-urgency-high {
+  @apply bg-rose-100 text-rose-800 border border-rose-300 font-semibold px-2.5 py-0.5 rounded-full text-xs;
+}
+
+.badge-urgency-medium {
+  @apply bg-amber-100 text-amber-800 border border-amber-300 font-semibold px-2.5 py-0.5 rounded-full text-xs;
+}
+
+.badge-urgency-low {
+  @apply bg-emerald-100 text-emerald-800 border border-emerald-300 font-semibold px-2.5 py-0.5 rounded-full text-xs;
+}

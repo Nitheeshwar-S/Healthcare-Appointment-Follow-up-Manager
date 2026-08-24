@@ -1,0 +1,23 @@
+{
+  "name": "healthcare-appointment-followup-manager",
+  "version": "1.0.0",
+  "description": "Full-stack Healthcare Appointment & Follow-up Manager with Patient, Doctor, and Admin portals",
+  "main": "backend/src/server.js",
+  "scripts": {
+    "setup": "npm run setup:backend && npm run setup:frontend",
+    "setup:backend": "cd backend && npm install && npx prisma db push && node prisma/seed.js",
+    "setup:frontend": "cd frontend && npm install",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "test": "cd backend && npm test",
+    "db:migrate": "cd backend && npx prisma db push",
+    "db:seed": "cd backend && node prisma/seed.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
